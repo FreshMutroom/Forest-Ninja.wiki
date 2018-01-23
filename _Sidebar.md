@@ -1,1 +1,1 @@
-![Forest Ninja](https://drive.google.com/open?id=1VEqtYCOdQgLpRKxRU_j6n0AsiCZqCV6K)
+![Forest Ninja](https://i.imgur.com/NhxmkuS.png)

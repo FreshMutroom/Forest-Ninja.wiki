@@ -1,3 +1,3 @@
-![Forest Ninja](https://imgur.com/a/utkik)
+![Forest Ninja](https://i.imgur.com/NhxmkuS.png)
 
 Welcome to the Forest-Ninja wiki!
